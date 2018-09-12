@@ -164,7 +164,7 @@ Por fim, da terceira fase:
 * **REQ-13**: Ter funcionalidades para gerenciar a lista de magias de personagens caster.
 * **REQ-14**: Ter funcionalidades para gerenciar os items de cada personagem.
 * **REQ-15**: Ter funcionalidades para gerenciar diferentes campanhas.
-* **REQ-16**: Ter funcionalidades para gerenciar cada sessão em cada uma das campanhas, em relação a história e decisões tomadas pelo grupo de aventureiros.
+* **REQ-16**: Ter funcionalidades para planejar cada sessão em cada uma das campanhas, em relação a história e decisões tomadas pelo grupo de aventureiros.
 * **REQ-17**: Ter funcionalidades para criar e gerenciar NPCs.
 * **REQ-18**: Ter funcionalidades para adicionar anotações do mestre em cada personagem, como possíveis desdobramentos das histórias, bônus ou arcos específicos de cada jogador.
 

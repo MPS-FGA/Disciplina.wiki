@@ -145,7 +145,7 @@ Da primeira fase, os requisitos são:
 
 * **REQ-01**: Ter funcionalidades para buscar os monstros do manual de monstros e do jogo base.
 * **REQ-02**: Ter funcionalidades para buscar as regras de combate.
-* **REQ-03**: Ter funcionalidades para buscar as classes do jogo e suas abilidades.
+* **REQ-03**: Ter funcionalidades para buscar as classes do jogo e suas habilidades, além das raças.
 * **REQ-04**: Ter funcionalidades para buscar os talentos disponíveis no jogo.
 * **REQ-05**: Ter funcionalidades para buscar todas as magias do jogo, e filtrá-las de diferentes formas.
 * **REQ-06**: Ter funcionalidades para buscar todos os items do jogo e filtrá-los por tipo.
@@ -184,7 +184,7 @@ Por fim, da terceira fase:
 Para o **primeiro** grupo de desenvolvimento, os critérios de avaliação de entrega de requisitos são:
 
 * **REQ-03**:
-    1. Inserir informações das classes no aplicativo, com suas habilidades, tabela de evolução, caminhos de especialização, e etc;
+    1. Inserir informações das classes no aplicativo, com suas habilidades, tabela de evolução, caminhos de especialização, além das raças disponíveis e etc;
     2. Criar sistema de busca para classes e suas habilidades;
 
 * **REQ-02**:
